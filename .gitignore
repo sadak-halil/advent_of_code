@@ -29,3 +29,7 @@ packages/
 # Misc
 *.log
 *.slnx
+
+# Python
+.venv/
+__pycache__/
